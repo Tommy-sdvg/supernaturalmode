@@ -1,0 +1,9 @@
+{
+  "entity.supernatural.dean": "Дин Винчестер",
+  "entity.supernatural.sam": "Сэм Винчестер",
+  "item.supernatural.dean_spawn_egg": "Позвать Дина",
+  "item.supernatural.sam_spawn_egg": "Позвать Сэма",
+  "message.supernatural.join": "%s теперь с тобой",
+  "message.supernatural.wait": "%s ждёт здесь",
+  "message.supernatural.follow": "%s идёт за тобой"
+}

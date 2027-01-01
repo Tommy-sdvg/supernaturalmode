@@ -1,0 +1,9 @@
+{
+  "entity.supernatural.dean": "Dean Winchester",
+  "entity.supernatural.sam": "Sam Winchester",
+  "item.supernatural.dean_spawn_egg": "Call Dean",
+  "item.supernatural.sam_spawn_egg": "Call Sam",
+  "message.supernatural.join": "%s is with you now",
+  "message.supernatural.wait": "%s is waiting here",
+  "message.supernatural.follow": "%s is following you"
+}
